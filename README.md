@@ -1,3 +1,3 @@
-# SurgeGUI Releases
+# Surgify Releases
 
-Public releases for SurgeGUI. Download the latest installer from the Releases tab.
+Public releases for Surgify. Download the latest installer from the Releases tab.
